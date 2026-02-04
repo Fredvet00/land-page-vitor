@@ -23,7 +23,7 @@
 
         /* Header */
         .header {
-            background: linear-gradient(135deg, #1a5d1a 0%, #228B22 100%);
+            background: linear-gradient(135deg, #8B0000 0%, #DC143C 100%);
             color: white;
             padding: 15px 20px;
             position: fixed;
@@ -48,7 +48,7 @@
         }
 
         .logo span {
-            color: #90EE90;
+            color: #FF6B6B;
         }
 
         .header-cta {
@@ -71,7 +71,7 @@
 
         /* Hero Section */
         .hero {
-            background: linear-gradient(135deg, #1a5d1a 0%, #2d8a2d 50%, #228B22 100%);
+            background: linear-gradient(135deg, #8B0000 0%, #B22222 50%, #DC143C 100%);
             color: white;
             padding: 120px 20px 60px;
             text-align: center;
@@ -92,12 +92,26 @@
         .hero-badge {
             display: inline-block;
             background: #FFD700;
-            color: #1a5d1a;
+            color: #8B0000;
             padding: 10px 25px;
             border-radius: 25px;
             font-weight: 700;
             font-size: 1.1rem;
             animation: pulse 2s infinite;
+        }
+
+        .hero-promo {
+            display: inline-block;
+            background: white;
+            color: #DC143C;
+            padding: 15px 30px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 1.4rem;
+            margin-top: 20px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            animation: pulse 2s infinite;
+            border: 3px solid #FFD700;
         }
 
         @keyframes pulse {
@@ -110,7 +124,7 @@
             background: white;
             padding: 30px 20px;
             text-align: center;
-            border-bottom: 3px solid #228B22;
+            border-bottom: 3px solid #DC143C;
         }
 
         .vendedor-card {
@@ -126,7 +140,7 @@
         .vendedor-avatar {
             width: 80px;
             height: 80px;
-            background: linear-gradient(135deg, #228B22, #32CD32);
+            background: linear-gradient(135deg, #DC143C, #FF6B6B);
             border-radius: 50%;
             display: flex;
             align-items: center;
@@ -136,7 +150,7 @@
         }
 
         .vendedor-info h3 {
-            color: #1a5d1a;
+            color: #8B0000;
             font-size: 1.3rem;
         }
 
@@ -158,7 +172,7 @@
 
         .catalog-title h2 {
             font-size: 2rem;
-            color: #1a5d1a;
+            color: #8B0000;
             margin-bottom: 10px;
         }
 
@@ -206,7 +220,7 @@
 
         .moto-price {
             font-size: 1.4rem;
-            color: #228B22;
+            color: #DC143C;
             font-weight: 700;
             margin-bottom: 15px;
         }
@@ -241,7 +255,7 @@
 
         /* Footer */
         .footer {
-            background: #1a5d1a;
+            background: #8B0000;
             color: white;
             padding: 40px 20px;
             text-align: center;
@@ -305,9 +319,9 @@
 
         /* Form Section */
         .form-section {
-            background: #e8f5e9;
+            background: #FFEBEE;
             padding: 30px 20px;
-            border-bottom: 3px solid #228B22;
+            border-bottom: 3px solid #DC143C;
         }
 
         .form-container {
@@ -317,7 +331,7 @@
         }
 
         .form-container h3 {
-            color: #1a5d1a;
+            color: #8B0000;
             margin-bottom: 5px;
             font-size: 1.3rem;
         }
@@ -342,14 +356,14 @@
 
         .form-group label {
             font-weight: 600;
-            color: #1a5d1a;
+            color: #8B0000;
             margin-bottom: 5px;
             font-size: 0.9rem;
         }
 
         .form-group input {
             padding: 12px 15px;
-            border: 2px solid #c8e6c9;
+            border: 2px solid #FFCDD2;
             border-radius: 8px;
             font-size: 1rem;
             font-family: 'Poppins', sans-serif;
@@ -358,8 +372,29 @@
 
         .form-group input:focus {
             outline: none;
-            border-color: #228B22;
-            box-shadow: 0 0 0 3px rgba(34, 139, 34, 0.2);
+            border-color: #DC143C;
+            box-shadow: 0 0 0 3px rgba(220, 20, 60, 0.2);
+        }
+
+        .form-group-checkbox {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding-top: 25px;
+        }
+
+        .form-group-checkbox input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            accent-color: #DC143C;
+            cursor: pointer;
+        }
+
+        .form-group-checkbox label {
+            font-weight: 600;
+            color: #8B0000;
+            font-size: 0.9rem;
+            cursor: pointer;
         }
 
         .form-group input::placeholder {
@@ -406,6 +441,8 @@
         <h1>Realize o Sonho da Sua Moto!</h1>
         <p>Catalogo completo de motos Shineray com financiamento facilitado. Escolha seu modelo e fale direto comigo!</p>
         <div class="hero-badge">Financiamento Pre-Aprovado</div>
+        <br>
+        <div class="hero-promo">* Somente R$ 10,00 de entrada! *</div>
     </section>
 
     <!-- Vendedor -->
@@ -441,6 +478,14 @@
                     <label for="clienteTelefone">WhatsApp</label>
                     <input type="text" id="clienteTelefone" placeholder="(00) 00000-0000" maxlength="15">
                 </div>
+                <div class="form-group">
+                    <label for="clienteNascimento">Data de Nascimento</label>
+                    <input type="date" id="clienteNascimento">
+                </div>
+                <div class="form-group-checkbox">
+                    <input type="checkbox" id="clienteCnh">
+                    <label for="clienteCnh">Possui CNH?</label>
+                </div>
             </div>
         </div>
     </section>
@@ -471,7 +516,7 @@
                 Este catalogo exibe produtos e ao clicar voce envia uma mensagem direta para o WhatsApp do vendedor.
             </p>
             <p style="font-size: 0.75rem; opacity: 0.5;">
-                Desenvolvido por Frederico Souza | <a href="mailto:contato@souzalabs.com.br" style="color: #90EE90; text-decoration: none;">Souza Labs</a>
+                Desenvolvido por Frederico Souza | <a href="mailto:contato@souzalabs.com.br" style="color: #FF6B6B; text-decoration: none;">Souza Labs</a>
                 - Catalogos e sistemas sob medida
             </p>
         </div>
@@ -562,6 +607,8 @@
         const inputNome = document.getElementById('clienteNome');
         const inputCpf = document.getElementById('clienteCpf');
         const inputTelefone = document.getElementById('clienteTelefone');
+        const inputNascimento = document.getElementById('clienteNascimento');
+        const inputCnh = document.getElementById('clienteCnh');
 
         // Mascara CPF
         inputCpf.addEventListener('input', function(e) {
@@ -588,12 +635,24 @@
             e.target.value = formatado;
         });
 
+        // Funcao para formatar data
+        function formatarData(dataStr) {
+            if (!dataStr) return '';
+            const partes = dataStr.split('-');
+            if (partes.length === 3) {
+                return `${partes[2]}/${partes[1]}/${partes[0]}`;
+            }
+            return dataStr;
+        }
+
         // Funcao para obter dados do formulario
         function getDadosCliente() {
             return {
                 nome: inputNome.value.trim(),
                 cpf: inputCpf.value.trim(),
-                telefone: inputTelefone.value.trim()
+                telefone: inputTelefone.value.trim(),
+                nascimento: formatarData(inputNascimento.value),
+                possuiCnh: inputCnh.checked
             };
         }
 
@@ -608,11 +667,13 @@
             const dados = getDadosCliente();
             let mensagem = `Ola! Tenho interesse na moto *${moto.nome}* - ${moto.preco}.\n\n`;
 
-            if (dados.nome || dados.cpf || dados.telefone) {
+            if (dados.nome || dados.cpf || dados.telefone || dados.nascimento || dados.possuiCnh !== undefined) {
                 mensagem += `*Meus dados:*\n`;
                 if (dados.nome) mensagem += `Nome: ${dados.nome}\n`;
                 if (dados.cpf) mensagem += `CPF: ${dados.cpf}\n`;
                 if (dados.telefone) mensagem += `WhatsApp: ${dados.telefone}\n`;
+                if (dados.nascimento) mensagem += `Data de Nascimento: ${dados.nascimento}\n`;
+                mensagem += `Possui CNH: ${dados.possuiCnh ? 'Sim' : 'Nao'}\n`;
                 mensagem += `\n`;
             }
 
@@ -625,11 +686,13 @@
             const dados = getDadosCliente();
             let mensagem = `Ola! Vi o catalogo de motos Shineray e gostaria de mais informacoes.\n\n`;
 
-            if (dados.nome || dados.cpf || dados.telefone) {
+            if (dados.nome || dados.cpf || dados.telefone || dados.nascimento || dados.possuiCnh !== undefined) {
                 mensagem += `*Meus dados:*\n`;
                 if (dados.nome) mensagem += `Nome: ${dados.nome}\n`;
                 if (dados.cpf) mensagem += `CPF: ${dados.cpf}\n`;
                 if (dados.telefone) mensagem += `WhatsApp: ${dados.telefone}\n`;
+                if (dados.nascimento) mensagem += `Data de Nascimento: ${dados.nascimento}\n`;
+                mensagem += `Possui CNH: ${dados.possuiCnh ? 'Sim' : 'Nao'}\n`;
             }
 
             return mensagem;
@@ -650,6 +713,8 @@
         inputNome.addEventListener('input', atualizarLinksGerais);
         inputCpf.addEventListener('input', atualizarLinksGerais);
         inputTelefone.addEventListener('input', atualizarLinksGerais);
+        inputNascimento.addEventListener('change', atualizarLinksGerais);
+        inputCnh.addEventListener('change', atualizarLinksGerais);
         atualizarLinksGerais();
 
         // Renderiza catalogo
